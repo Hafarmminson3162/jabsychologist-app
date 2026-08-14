@@ -1,0 +1,8 @@
+{
+  "name": "Jabsychologist",
+  "description": "Hệ thống Sàng lọc \u0026 Dự đoán Rối loạn Tâm thần DSM-5 theo Định lý Bayes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
